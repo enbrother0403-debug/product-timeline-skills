@@ -8,3 +8,7 @@
 成品默认蓝色 `#305496` 表头、35磅表头和60磅产品行，冻结首行及 A–C 列，实际表格自动筛选覆盖全表。仍保留卖家精灵网页产品库建库/导出、原有字段以及图片同格 DP 链接；多关键词继续同月跨词去重、跨月保留记录。用户当次明确给出其他参数或模板时优先使用并记录差异。
 
 两份 Skill 均自带 `references/sales-and-gaps.md` 和 `references/workbook-style.md`；更新时复制完整 Skill 目录，不能只替换 `SKILL.md`。
+
+## SIF 登录入口
+
+两份 Skill 自带 `references/sif-login.md`：使用 Codex 内置浏览器和 Apollo 已授权保存账号登录/切换，从 Apollo 的 Sif 服务入口进入并核验新标签页。有效会话直接复用，不转个人 Chrome；没有实际看到验证码时不要求用户完成验证码。

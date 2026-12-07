@@ -14,6 +14,8 @@ description: 从 SIF 产品时光机逐月获取同一个 Amazon 关键词的数
 
 ## 执行入口
 
+每次进入 SIF 前先阅读 [内置浏览器 Apollo 登录](references/sif-login.md)：复用有效会话；失效时从内置浏览器紫色盾牌 Apollo 登录/切换，再点 Sif 服务入口并核验新标签页。使用已授权保存账号完成常规登录，不转去个人 Chrome，不在未见验证码时要求用户处理验证码。
+
 每次执行前阅读 [逐步执行与验收](references/full-workflow.md)、[销量与缺口统一规则](references/sales-and-gaps.md) 和 [统一成品样式](references/workbook-style.md)。按本次参数 → SIF 月度原表 → 原始审计与换算 → 合并透视 → 完整池历史销量缺口核验 → 阈值筛选 → SellerSprite 网页产品库及最高销量月份导出 → 字段引用和同格图片/DP链接 → 排版及全表验收执行。
 
 ## 必须守住的关系
